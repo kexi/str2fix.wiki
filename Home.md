@@ -1,4 +1,4 @@
 Welcome to the str2fix wiki!
 
 
-[Packaging](https://betterscientificsoftware.github.io/python-for-hpc/tutorials/python-pypi-packaging/)
+[Creating a pip installable package](https://betterscientificsoftware.github.io/python-for-hpc/tutorials/python-pypi-packaging/)
